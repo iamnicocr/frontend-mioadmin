@@ -5,7 +5,7 @@ Frontend funcional del sistema administrativo MIO, construido con Next.js App Ro
 ## Requisitos
 
 - Node.js 20+
-- Backend NestJS MIO corriendo en `http://localhost:3000`
+- Backend NestJS MIO corriendo en `http://13.59.51.80:3001/`
 
 ## Variables de entorno
 
@@ -25,7 +25,7 @@ npm run dev
 Frontend:
 
 ```text
-http://localhost:3001
+http://13.59.51.80:3001/
 ```
 
 ## Importante
